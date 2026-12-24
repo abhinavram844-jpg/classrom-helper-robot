@@ -46,11 +46,11 @@ Instead of training a language model from scratch (which needs trillions of word
 
 | Part | Purpose |
 |---|---|
-| Raspberry Pi | Main computer: AI, voice, vision and decisions |
-| Arduino | Controls the motors and reads the sensors |
-| Motors + motor drivers | Drive the robot around the classroom |
-| Ultrasonic sensors | Obstacle avoidance |
-| Camera | Finds the student who needs help (e.g. a raised hand) |
+| Raspberry Pi 5 | Main computer: AI, voice, vision and decisions |
+| Arduino (Nano for optimizing space) | Controls the motors and reads the sensors |
+| Motors + motor drivers (BTS7960)| Drive the robot around the classroom |
+| Ultrasonic sensors (HC-SR04) | Obstacle avoidance |
+| Camera (Pi Camera module 3/LiDAR)| Finds the student who needs help (e.g. a raised hand) |
 | Microphone | Hears students' questions |
 | Speaker | Speaks the answers |
 | Custom body | Designed in CAD and 3D printed |
