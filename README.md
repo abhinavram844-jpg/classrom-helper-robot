@@ -29,12 +29,12 @@ In a large class, teachers can't provide support for every student and many stud
 Instead of training a language model from scratch (which needs trillions of words and huge computing power), the robot will use an **existing open language model fine-tuned on the CBSE textbook**. This is transfer learning: the model already understands language, and fine-tuning teaches it the curriculum and how to explain it at the right level.
 
 **Pipeline**
-1. **Base model:** a small open language model (1–8 billion parameters), e.g. Llama, Qwen, Gemma or Phi
+1. **Base model:** a small open language model (1–8 billion parameters) - Llama, Qwen, Gemma or Phi
 2. **Dataset:** thousands of question–answer pairs built from the CBSE textbook:
    - the textbook's exercise questions
    - questions written by teachers
    - questions generated with a larger AI model, then checked for correctness
-3. **Fine-tuning:** using **LoRA**, which freezes the base model and trains only small added layers; trained on a GPU (e.g. Google Colab)
+3. **Fine-tuning:** using **LoRA**, which freezes the base model and trains only small added layers; trained on GPU like Google Colab
 4. **Testing:** on held-out questions the model has never seen, measuring how many answers are correct
 5. **Deployment:** the model is compressed (quantized) to run on the robot or on a computer in the classroom
 
