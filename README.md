@@ -2,15 +2,15 @@
 
 A mobile robot designed to move around the class to **answer students' doubts, explain topics, and generate quick quizzes**, based on the CBSE curriculum. 
 
-**Status:** Planning/Design phase
+**Status:** Planning/Design phase 🚀📊
 
 ---
 
-## The Problem
+## The Problem 💻
 
 In a large class, teachers can't provide support for every student and many students hesitate to ask questions in front of a lot of people. Doubts pile up, and students fall behind. 
 
-## Target audience
+## Target audience 🧑‍🧑‍🧒
 
 - **Students:** get doubts answered on the spot, in plain English, without waiting
 - **Teachers:** an extra helper in the room that answers routine questions and runs quick quizzes, so they can focus on teaching. 
